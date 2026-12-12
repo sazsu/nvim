@@ -15,7 +15,7 @@ return {
           expr = '(builtins.getFlake "/Users/em/dotfiles").darwinConfigurations.zephyr.options',
         },
         home_manager = {
-          expr = '(builtins.getFlake "/Users/em/dotfiles").homeConfigurations."em@zephyr".options)',
+          expr = '(builtins.getFlake "/Users/em/dotfiles").homeConfigurations.zephyr.options.home-manager.users.type.getSubOptions []',
         },
       },
     },
