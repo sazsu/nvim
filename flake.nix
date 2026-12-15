@@ -9,6 +9,7 @@
       url = "github:windwp/nvim-autopairs";
       flake = false;
     };
+    fff-nvim.url = "github:dmtrKovalenko/fff";
   };
 
   outputs = {
@@ -97,6 +98,9 @@
           ];
           yazi = [
             yazi-nvim
+          ];
+          fff = [
+            inputs.fff-nvim.packages.${pkgs.stdenv.system}.fff-nvim
           ];
         };
         general = with pkgs.vimPlugins; {

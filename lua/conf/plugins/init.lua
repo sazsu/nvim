@@ -12,6 +12,7 @@ require('lze').load {
   { import = 'conf.plugins.indent-blankline' },
   { import = 'conf.plugins.wakatime' },
   { import = 'conf.plugins.auto-pairs' },
+  { import = 'conf.plugins.fff' },
 }
 require('conf.plugins.lsp')
 

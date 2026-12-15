@@ -1,8 +1,6 @@
 return {
   'telescope.nvim',
   keys = {
-    { "<leader>ff", function() return require('telescope.builtin').find_files() end, mode = {'n'} },
-    { "<leader>fg", function() return require('telescope.builtin').live_grep() end, mode = {'n'} },
     { "<leader>fh", function() return require('telescope.builtin').help_tags() end, mode = {'n'} },
     { "<leader>fp", function() return require('telescope.builtin').buffers() end, mode = {'n'} },
     { "<leader>fb", function() return require('telescope.builtin').colorscheme() end, mode = {'n'} },
