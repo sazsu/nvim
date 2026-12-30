@@ -10,6 +10,7 @@
       flake = false;
     };
     fff-nvim.url = "github:dmtrKovalenko/fff";
+    nib.url = "github:manic-systems/nib";
   };
 
   outputs = {
@@ -54,6 +55,7 @@
           nix = [
             nixd
             nil
+            inputs.nib.packages.${pkgs.stdenv.hostPlatform.system}.default
           ];
           misc = [
             jinja-lsp

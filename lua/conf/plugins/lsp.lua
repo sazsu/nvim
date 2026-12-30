@@ -22,7 +22,8 @@ return {
       'jinja_lsp',
       'ts_ls',
       'gopls',
-      'tofu_ls'
+      'tofu_ls',
+      'nib'
     })
   end,
 }
